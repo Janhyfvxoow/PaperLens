@@ -118,7 +118,7 @@ jobs:
           $('reset').onclick=()=>{selected=null;for(let i of ['input','namebox','file'])$(i).value='';$('input').placeholder='粘贴英文段落'}
           window.ondragover=e=>e.preventDefault();window.ondrop=e=>{e.preventDefault();if(!busy&&!$('start').dataset.retry&&e.dataTransfer.files.length){pick(e.dataTransfer.files[0]);if(!$('docForm').open)$('docForm').showModal()}}
           function rowFor(en){
-           let tip='作者提出了什么问题？找出用来验证它的实验和对照。',kind='阅读提示'
+           let tip='作者提出了什么问题？找出用来验证它的实验和对照。',kind='阅读提示。'
            if(/capacity retention/i.test(en)){kind='术语 · 容量保持率';tip='循环后容量与初始容量的比值。比较不同论文时，核对循环次数、倍率、电压窗口与温度。'}
            else if(/specific capacity/i.test(en)){kind='术语 · 比容量';tip='单位质量对应的电荷容量。请核对分母是活性物质质量还是整个电极质量。'}
            else if(/\bXRD\b/i.test(en)){kind='表征 · XRD';tip='X 射线衍射可用于分析物相。峰位变化还可能来自应变或仪器偏差。'}
